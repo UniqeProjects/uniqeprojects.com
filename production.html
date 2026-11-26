@@ -13,13 +13,12 @@
 
 <header class="top"><div class="wrap">
   <a class="logo" href="index.html"><img src="img/uniqe-logo.png" alt="UNIQE Projects"></a>
-  <nav aria-label="Main">
-    <a href="production.html" aria-current="page">Production</a>
-    <a href="fire-protection.html">Fire Protection</a>
-    <a href="menu-boards.html">Menu Boards</a>
-    <a href="lobby-screens.html">Lobby Screens</a>
-    <a href="index.html#idea">Custom software</a>
-    <a class="btn go" href="index.html#contact">Book a demo</a>
+  <span class="here">Production Management</span>
+  <nav aria-label="Production Management">
+    <a href="#what">What it does</a>
+    <a href="#screens">Screens</a>
+    <a href="#fit">Built for your plant</a>
+    <a class="btn go" href="#contact">Book a demo</a>
   </nav>
 </div></header>
 
@@ -39,10 +38,10 @@
       <li>Shortages and late orders flagged early</li>
       <li>Board TVs and KPIs that update themselves</li>
     </ul>
-    <div class="ctas"><a class="btn go" href="index.html#contact">Book a free demo</a><a class="btn ghost" href="#what">What it does</a></div>
+    <div class="ctas"><a class="btn go" href="#contact">Book a free demo</a><a class="btn ghost" href="#what">What it does</a></div>
   </div>
   <div>
-    <div class="screen"><img src="img/pms-tv.jpg" alt="The management board TV showing every line's orders and status (made-up data)" width="1600" height="718"></div>
+    <div class="screen fade" data-fade="5500"><img class="on" src="img/pms-tv.jpg" alt="The management board TV showing every line's orders and status (made-up data)" width="1600" height="718" data-cap="The management board TV. Example plant, made-up data."><img src="img/pms-line-board.jpg" alt="A line's build schedule (made-up data)" data-cap="A line's build schedule at the workstation. Example plant, made-up data."></div>
     <p class="caption">The management board TV. Example plant, made-up data.</p>
   </div>
 </div></section>
@@ -61,7 +60,7 @@
   </ul>
 </div></section>
 
-<section><div class="wrap">
+<section id="screens"><div class="wrap">
   <div class="gallery">
     <div><div class="screen"><img src="img/pms-line-board.jpg" alt="A line's build schedule (made-up data)" loading="lazy"></div><p class="caption">A line's build schedule.</p></div>
     <div><div class="screen"><img src="img/pms-kpi.jpg" alt="KPI cards with monthly calendars and charts (made-up data)" loading="lazy" style="max-height:420px;object-fit:cover;object-position:top"></div><p class="caption">KPI cards, entered by supervisors.</p></div>
@@ -70,7 +69,7 @@
   <p class="caption">The plant overview. All pictures use a made-up example plant.</p>
 </div></section>
 
-<section><div class="wrap" style="display:grid;gap:18px;max-width:820px">
+<section id="fit"><div class="wrap" style="display:grid;gap:18px;max-width:820px">
   <p class="kicker">Built for your plant</p>
   <h2>Every plant works differently. Your board should too.</h2>
   <p class="lead">We set it up around your lines and cells, your schedule columns, your packaging steps, your KPIs and targets, and the words your people already use. It runs in a web browser on the computers and TVs you have, with nothing to install.</p>
@@ -85,6 +84,7 @@
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 UNIQE Projects LLC</span><span>Chester County, PA</span><a href="index.html">All programs</a></div></footer>
+<footer><div class="wrap"><span>© 2026 UNIQE Projects LLC</span><span>Chester County, PA</span><a href="index.html">UNIQE Projects home</a><div class="others"><span>Other programs by UNIQE:</span><a href="fire-protection.html">Fire Protection Jobs</a><a href="menu-boards.html">TV Menu Boards</a><a href="lobby-screens.html">Lobby TV Screens</a><a href="index.html#idea">Custom software</a></div></div></footer>
+<script src="site.js" defer></script>
 </body>
 </html>

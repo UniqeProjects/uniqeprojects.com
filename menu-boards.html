@@ -13,13 +13,11 @@
 
 <header class="top"><div class="wrap">
   <a class="logo" href="index.html"><img src="img/uniqe-logo.png" alt="UNIQE Projects"></a>
-  <nav aria-label="Main">
-    <a href="production.html">Production</a>
-    <a href="fire-protection.html">Fire Protection</a>
-    <a href="menu-boards.html" aria-current="page">Menu Boards</a>
-    <a href="lobby-screens.html">Lobby Screens</a>
-    <a href="index.html#idea">Custom software</a>
-    <a class="btn go" href="index.html#contact">Book a demo</a>
+  <span class="here">TV Menu Boards</span>
+  <nav aria-label="TV Menu Boards">
+    <a href="#what">What it does</a>
+    <a href="#pricing">Pricing</a>
+    <a class="btn go" href="#contact">Book a demo</a>
   </nav>
 </div></header>
 
@@ -46,13 +44,13 @@
       <div><h4>BREAKFAST</h4>
         <div class="row"><span>Farmhouse Eggs</span><span>9.50</span></div>
         <div class="row"><span>Buttermilk Stack</span><span>8.75</span></div>
-        <div class="row"><span class="out">Lemon Ricotta Toast</span><span class="tag">Sold out</span></div>
+        <div class="row sold" data-toggle-sold><span class="name">Lemon Ricotta Toast</span><span class="p">8.25</span><span class="tag">Sold out</span></div>
         <div class="row"><span>Breakfast Burrito</span><span>10.25</span></div>
         <div class="row"><span>Steel-cut Oats</span><span>6.50</span></div>
       </div>
       <div><h4>COFFEE &amp; MORE</h4>
         <div class="row"><span>Drip</span><span>2.50</span></div>
-        <div class="row"><span>Latte</span><span>4.25</span></div>
+        <div class="row"><span>Latte</span><span data-prices="4.25,4.50">4.25</span></div>
         <div class="row"><span>Cold Brew</span><span>4.00</span></div>
         <div class="row"><span>Chai</span><span>4.25</span></div>
         <div class="row"><span>Fresh OJ</span><span>3.75</span></div>
@@ -93,6 +91,7 @@
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 UNIQE Projects LLC</span><span>Chester County, PA</span><a href="index.html">All programs</a></div></footer>
+<footer><div class="wrap"><span>© 2026 UNIQE Projects LLC</span><span>Chester County, PA</span><a href="index.html">UNIQE Projects home</a><div class="others"><span>Other programs by UNIQE:</span><a href="production.html">Production Management</a><a href="fire-protection.html">Fire Protection Jobs</a><a href="lobby-screens.html">Lobby TV Screens</a><a href="index.html#idea">Custom software</a></div></div></footer>
+<script src="site.js" defer></script>
 </body>
 </html>
