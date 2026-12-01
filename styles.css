@@ -203,10 +203,14 @@ footer .others { flex-basis: 100%; padding-top: 14px; margin-top: 4px; border-to
 @media (max-width: 560px) { .top .here { display: none; } }
 
 
-.custom-card { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; padding: 16px 22px; border-radius: 14px; text-decoration: none; color: inherit; background: linear-gradient(135deg, #0f2310, var(--panel) 70%); border: 1px solid #23502a; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
-.custom-card .for { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green-ink); display: block; }
-.custom-card h3 { font-size: 19px; margin-top: 4px; }
-.custom-card .go2 { font-weight: 600; color: var(--green-ink); white-space: nowrap; }
+.custom-card { display: flex; align-items: center; justify-content: space-between; gap: 18px 32px; flex-wrap: wrap; padding: 24px 30px; border-radius: 16px; text-decoration: none; color: inherit; background: linear-gradient(135deg, #12301a, var(--panel) 75%); border: 1px solid #2f6b38; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
+.custom-card .cc-text { flex: 1 1 520px; display: grid; gap: 6px; }
+.custom-card .for { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green-ink); display: block; }
+.custom-card h3 { font-size: clamp(24px, 3vw, 32px); font-weight: 700; }
+.custom-card .sub { color: var(--ink2); font-size: 17px; max-width: 66ch; }
+
+.custom-card .go2 { font-weight: 700; color: #0b0b0b; background: var(--green); padding: 12px 20px; border-radius: 10px; white-space: nowrap; }
+@media (max-width: 560px) { .custom-card { padding: 20px; } .custom-card .go2 { white-space: normal; text-align: center; flex: 1 1 100%; } }
 .pick-note { font-size: 13px; color: var(--ink3); }
 
 
@@ -250,3 +254,4 @@ footer .others { flex-basis: 100%; padding-top: 14px; margin-top: 4px; border-to
 
 .plan-notes { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 10px; max-width: 78ch; color: var(--ink2); }
 .plan-notes strong { color: var(--ink); }
+.pick-label { font-size: 15px; font-weight: 600; color: var(--ink2); margin-bottom: -8px; }
