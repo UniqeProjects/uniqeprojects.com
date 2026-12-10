@@ -270,3 +270,20 @@ footer .others { flex-basis: 100%; padding-top: 14px; margin-top: 4px; border-to
 .plan-notes { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 10px; max-width: 78ch; color: var(--ink2); }
 .plan-notes strong { color: var(--ink); }
 .pick-label { font-size: 15px; font-weight: 600; color: var(--ink2); margin-bottom: -8px; }
+
+
+.proven .wrap { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; max-width: 980px; }
+.proven .words { display: grid; gap: 14px; }
+.proven .ba { display: grid; gap: 16px; margin-top: 10px; }
+.proven .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.proven .shot { position: relative; aspect-ratio: 2 / 1; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.12); background-color: #111; background-repeat: no-repeat; }
+.proven .tag { position: absolute; left: 10px; top: 10px; font: 700 12px/1 var(--body); letter-spacing: 0.14em; text-transform: uppercase; padding: 7px 10px; border-radius: 6px; color: #fff; }
+.proven .tag.before { background: #B90B0B; }
+.proven .tag.after { background: #43B649; color: #06140a; left: auto; right: 10px; }
+.proven .cap { position: absolute; left: 10px; bottom: 10px; background: rgba(0, 0, 0, 0.78); color: #fff; font: 600 14px/1.2 var(--body); padding: 7px 10px; border-radius: 6px; }
+.proven .cap small { display: block; margin-top: 4px; font-size: 11px; font-weight: 500; color: #b9c2cc; }
+.proven .s-sched { background-image: url(img/ster-before-schedule.jpg); background-size: cover; background-position: center; }
+.proven .s-line { background-image: url(img/pms-line-board.jpg); background-size: 165% auto; background-position: 0 0; }
+.proven .s-kpiwall { background-image: url(img/ster-before-kpi.jpg); background-size: cover; background-position: center; }
+.proven .s-kpi { background-image: url(img/pms-kpi.jpg); background-size: 100% auto; background-position: 0 7%; }
+@media (max-width: 700px) { .proven .pair { grid-template-columns: 1fr; } }
