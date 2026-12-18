@@ -168,6 +168,7 @@ section + section { border-top: 1px solid var(--line); }
 
 .prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .price { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: grid; gap: 8px; align-content: start; }
+.price.hi { border: 2px solid var(--green, #43B649); background: rgba(67,182,73,0.08); }
 .price .amt { font: 700 34px/1.1 var(--head); }
 .price .amt small { font-size: 16px; color: var(--ink3); font-weight: 500; }
 .price .amt2 { font: 700 22px/1.2 var(--head); color: var(--ink2); }
